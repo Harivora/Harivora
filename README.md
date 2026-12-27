@@ -1,17 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:1F2A5C,100:6D28D9&section=header" alt="" width="100%" />
-
-<h1 align="center">Harikrishna Vora</h1>
-<p align="center"><b>AI / ML Engineer · AI Agents & Automation</b></p>
+<img src="assets/banner.svg" alt="Harikrishna Vora, AI / ML Engineer" width="100%" />
 
 <a href="https://github.com/Harivora">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=10B981&center=true&vCenter=true&repeat=true&width=720&height=48&lines=AI+%2F+ML+Engineer;AI+Agents+%26+Automation;Helping+organizations+become+AI-native;Lead+%40+Atmiya+Developer+Students+Club;Currently+learning+JavaScript;Open-source+enthusiast+%26+lifelong+learner" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&repeat=true&width=720&height=48&lines=AI+%2F+ML+Engineer;AI+Agents+%26+Automation;Helping+organizations+become+AI-native;Lead+%40+Atmiya+Developer+Students+Club;Currently+learning+JavaScript;Open-source+enthusiast+%26+lifelong+learner" alt="Typing animation" />
 </a>
 
 <br/><br/>
 
-<a href="https://portfolio-harikrishnavora.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-harikrishnavora.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/harikrishnavora/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/harikrishna.ai/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://orcid.org/0009-0006-0951-7219"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
@@ -38,7 +35,7 @@
 }
 ```
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:C4B5FD,100:A78BFA" alt="" />
+<img src="assets/divider.svg" width="100%" height="4" alt="" />
 
 <h2 align="center">⚡ What I Build</h2>
 
@@ -46,19 +43,18 @@
 - 🧠 **Applied ML:** document intelligence, speech-to-text, image understanding and OCR, packaged into usable assistants
 - 🚀 **AI Products:** [Profify](https://profify.in), an AI CFO platform for Indian D2C brands, and SwasthyaAI, an Ayurveda AI doctor
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:C4B5FD,100:A78BFA" alt="" />
+<img src="assets/divider.svg" width="100%" height="4" alt="" />
 
 <h2 align="center">📌 Featured Projects</h2>
 
 - **[my-ai-assistant](https://github.com/Harivora/my-ai-assistant)** &nbsp;![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)<br/>A personal ChatGPT-style assistant that summarizes PDFs, transcribes audio and video, describes images and extracts text from them.
 - **[SwasthyaAI](https://github.com/Harivora/SwasthyaAI)** &nbsp;![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)<br/>An Ayurveda AI doctor.
-- **[ADSC-Website](https://github.com/Harivora/ADSC-Website)** &nbsp;![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)<br/>The official website of the Atmiya Developer Students Club.
+- **[ADSC-Website](https://github.com/Harivora/ADSC-Website)** &nbsp;![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)<br/>Website for the Atmiya Developer Students Club.
 - **[AI-Project-Showcase](https://github.com/Harivora/AI-Project-Showcase)**<br/>A showcase of all my AI projects.
 
 More in my [repositories](https://github.com/Harivora?tab=repositories).
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:C4B5FD,100:A78BFA" alt="" />
-
+<img src="assets/divider.svg" width="100%" height="4" alt="" />
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -66,7 +62,7 @@ More in my [repositories](https://github.com/Harivora?tab=repositories).
 <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,pytorch,tensorflow,fastapi,docker,git,github,vercel,linux&perline=13" alt="Tech stack" />
 </div>
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:C4B5FD,100:A78BFA" alt="" />
+<img src="assets/divider.svg" width="100%" height="4" alt="" />
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -76,59 +72,58 @@ More in my [repositories](https://github.com/Harivora?tab=repositories).
 <tr>
 <td valign="middle" align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Harivora&show_icons=true&count_private=true&rank_icon=github&title_color=C4B5FD&text_color=C9D1D9&icon_color=A78BFA&bg_color=0D1117&border_color=30363D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Harivora&show_icons=true&count_private=true&rank_icon=github&title_color=059669&text_color=24292F&icon_color=8250DF&bg_color=FFFFFF&border_color=D0D7DE" />
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Harivora&show_icons=true&count_private=true&rank_icon=github&title_color=059669&text_color=24292F&icon_color=8250DF&bg_color=FFFFFF&border_color=D0D7DE" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Harivora&show_icons=true&count_private=true&rank_icon=github&title_color=C4B5FD&text_color=C9D1D9&icon_color=F472B6&bg_color=0D1117&border_color=30363D" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Harivora&show_icons=true&count_private=true&rank_icon=github&title_color=7C3AED&text_color=24292F&icon_color=DB2777&bg_color=FFFFFF&border_color=D0D7DE" />
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Harivora&show_icons=true&count_private=true&rank_icon=github&title_color=7C3AED&text_color=24292F&icon_color=DB2777&bg_color=FFFFFF&border_color=D0D7DE" />
 </picture>
 </td>
 <td valign="middle" align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Harivora&layout=compact&langs_count=6&card_width=380&title_color=C4B5FD&text_color=C9D1D9&bg_color=0D1117&border_color=30363D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Harivora&layout=compact&langs_count=6&card_width=380&title_color=059669&text_color=24292F&bg_color=FFFFFF&border_color=D0D7DE" />
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harivora&layout=compact&langs_count=6&card_width=380&title_color=059669&text_color=24292F&bg_color=FFFFFF&border_color=D0D7DE" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Harivora&layout=compact&langs_count=6&card_width=380&title_color=7C3AED&text_color=24292F&bg_color=FFFFFF&border_color=D0D7DE" />
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harivora&layout=compact&langs_count=6&card_width=380&title_color=7C3AED&text_color=24292F&bg_color=FFFFFF&border_color=D0D7DE" />
 </picture>
 </td>
 </tr>
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Harivora&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=30363D&stroke=30363D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Harivora&background=FFFFFF&ring=8250DF&fire=059669&currStreakLabel=059669&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&border=D0D7DE&stroke=D0D7DE" />
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Harivora&background=FFFFFF&ring=8250DF&fire=059669&currStreakLabel=059669&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&border=D0D7DE&stroke=D0D7DE" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Harivora&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=C4B5FD&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=30363D&stroke=30363D" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Harivora&background=FFFFFF&ring=7C3AED&fire=DB2777&currStreakLabel=7C3AED&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&border=D0D7DE&stroke=D0D7DE" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Harivora&background=FFFFFF&ring=7C3AED&fire=DB2777&currStreakLabel=7C3AED&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&border=D0D7DE&stroke=D0D7DE" />
 </picture>
 
 <br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Harivora&bg_color=0D1117&color=C4B5FD&line=A78BFA&point=FFFFFF&area=true&area_color=A78BFA&title_color=C4B5FD&hide_border=true&radius=10&custom_title=Contribution%20Activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Harivora&bg_color=FFFFFF&color=24292F&line=8250DF&point=059669&area=true&area_color=8250DF&title_color=059669&hide_border=true&radius=10&custom_title=Contribution%20Activity" />
-  <img alt="Contribution activity" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harivora&bg_color=FFFFFF&color=24292F&line=8250DF&point=059669&area=true&area_color=8250DF&title_color=059669&hide_border=true&radius=10&custom_title=Contribution%20Activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Harivora&bg_color=FFFFFF&color=24292F&line=7C3AED&point=DB2777&area=true&area_color=7C3AED&title_color=7C3AED&hide_border=true&radius=10&custom_title=Contribution%20Activity" />
+  <img alt="Contribution activity" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harivora&bg_color=FFFFFF&color=24292F&line=7C3AED&point=DB2777&area=true&area_color=7C3AED&title_color=7C3AED&hide_border=true&radius=10&custom_title=Contribution%20Activity" />
 </picture>
 
-</div>
+<br/><br/>
 
-<br/>
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harivora/Harivora/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harivora/Harivora/output/github-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Harivora/Harivora/output/github-snake.svg" />
 </picture>
+
 </div>
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:C4B5FD,100:A78BFA" alt="" />
+<img src="assets/divider.svg" width="100%" height="4" alt="" />
 
 <h2 align="center">🏅 Community & Achievements</h2>
 
 <div align="center">
 
-<a href="https://github.com/Atmiya-Developer-Students-Club"><img src="https://img.shields.io/badge/Lead-Atmiya%20Developer%20Students%20Club-1F2A5C?style=for-the-badge&logo=github&logoColor=white" alt="ADSC" /></a>
-<img src="https://img.shields.io/badge/🦈-Pull%20Shark-0D1117?style=for-the-badge" alt="Pull Shark" />
-<img src="https://img.shields.io/badge/🎲-YOLO-0D1117?style=for-the-badge" alt="YOLO" />
+<a href="https://github.com/Atmiya-Developer-Students-Club"><img src="https://img.shields.io/badge/Lead-Atmiya%20Developer%20Students%20Club-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="ADSC" /></a>
+<img src="https://img.shields.io/badge/GitHub-Pull%20Shark-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
+<img src="https://img.shields.io/badge/GitHub-YOLO-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
 
 </div>
 
-<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:C4B5FD,100:A78BFA" alt="" />
+<img src="assets/divider.svg" width="100%" height="4" alt="" />
 
 <h2 align="center">🤝 Let's Build Something</h2>
 
@@ -138,7 +133,7 @@ I'm looking to collaborate on **AI-ML** projects. Reach out on LinkedIn or Insta
 
 <br/>
 
-<a href="https://portfolio-harikrishnavora.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://portfolio-harikrishnavora.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/harikrishnavora/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/harikrishna.ai/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
@@ -146,10 +141,12 @@ I'm looking to collaborate on **AI-ML** projects. Reach out on LinkedIn or Insta
 
 <i>"Transforming ideas into robust applications."</i>
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Harivora&label=Profile%20Views&color=6D28D9&style=flat-square" alt="Profile views" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:6D28D9,50:1F2A5C,100:0D1117&section=footer" alt="" width="100%" />
+<br/>
+
+<img src="assets/divider.svg" width="100%" height="4" alt="" />
